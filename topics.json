@@ -850,5 +850,9 @@
   {
     "topic": "Human blood vessels total length scale",
     "kind": "long"
+  },
+  {
+    "topic": "James Webb Telescope Milky Way Discovery",
+    "kind": "short"
   }
 ]

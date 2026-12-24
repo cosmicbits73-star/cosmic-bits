@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Tardigrade survival in extreme environments",
-    "kind": "short"
-  },
-  {
     "topic": "Electric Eel Natural Gene Editing Discovery",
     "kind": "short"
   },
@@ -1198,5 +1194,9 @@
   {
     "topic": "Rogue planet habitability myth",
     "kind": "short"
+  },
+  {
+    "topic": "Fate of the Universe Lifespan Scale",
+    "kind": "long"
   }
 ]

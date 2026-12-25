@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Human Body Natural Bioluminescence",
-    "kind": "short"
-  },
-  {
     "topic": "Animals with shocking real superpowers",
     "kind": "long"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "The Big Crunch Expansion Myth",
+    "kind": "short"
+  },
+  {
+    "topic": "What if you stopped sleeping completely",
     "kind": "short"
   }
 ]

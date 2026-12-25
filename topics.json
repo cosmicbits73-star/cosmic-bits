@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Isaac Newton and the Apple Myth",
-    "kind": "short"
-  },
-  {
     "topic": "Earth's Hidden Mantle Ocean vs Surface Oceans",
     "kind": "long"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "Metallic Water Scientific Discovery",
+    "kind": "short"
+  },
+  {
+    "topic": "Human Survival Inside A Black Hole",
     "kind": "short"
   }
 ]

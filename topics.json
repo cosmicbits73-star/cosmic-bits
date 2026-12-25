@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Animals with shocking real superpowers",
-    "kind": "long"
-  },
-  {
     "topic": "Astronaut height growth in space",
     "kind": "short"
   },
@@ -1198,5 +1194,9 @@
   {
     "topic": "What if you stopped sleeping completely",
     "kind": "short"
+  },
+  {
+    "topic": "The Charles Darwin Galapagos Finch Myth",
+    "kind": "long"
   }
 ]

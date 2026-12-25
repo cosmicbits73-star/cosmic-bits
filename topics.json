@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Astronaut height growth in space",
-    "kind": "short"
-  },
-  {
     "topic": "Animal Quantum Navigation and Regeneration",
     "kind": "long"
   },
@@ -1198,5 +1194,9 @@
   {
     "topic": "The Charles Darwin Galapagos Finch Myth",
     "kind": "long"
+  },
+  {
+    "topic": "Sperm Whale Sound Power Comparison",
+    "kind": "short"
   }
 ]

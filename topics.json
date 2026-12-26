@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Animal Quantum Navigation and Regeneration",
-    "kind": "long"
-  },
-  {
     "topic": "The Myth of Seeing Dead Stars",
     "kind": "long"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "Sperm Whale Sound Power Comparison",
+    "kind": "short"
+  },
+  {
+    "topic": "The Weekend Sleep Debt Catch-up Myth",
     "kind": "short"
   }
 ]

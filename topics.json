@@ -1,9 +1,5 @@
 [
   {
-    "topic": "What if a supernova exploded nearby?",
-    "kind": "short"
-  },
-  {
     "topic": "What if you fell into a black hole",
     "kind": "long"
   },
@@ -1198,5 +1194,9 @@
   {
     "topic": "The Barn Owl Total Darkness Myth",
     "kind": "short"
+  },
+  {
+    "topic": "Super-Earth Water Worlds and Deep Ice VII",
+    "kind": "long"
   }
 ]

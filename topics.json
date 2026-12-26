@@ -1,9 +1,5 @@
 [
   {
-    "topic": "The Myth of Seeing Dead Stars",
-    "kind": "long"
-  },
-  {
     "topic": "Light Travel Time and Cosmic History",
     "kind": "short"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "The Weekend Sleep Debt Catch-up Myth",
+    "kind": "short"
+  },
+  {
+    "topic": "Deep sea giant isopods and evolution",
     "kind": "short"
   }
 ]

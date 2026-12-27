@@ -1,9 +1,5 @@
 [
   {
-    "topic": "The Myth of Deep Sea Crushing Pressure",
-    "kind": "long"
-  },
-  {
     "topic": "Antonie van Leeuwenhoek and Microscopic Life",
     "kind": "short"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "The scale of prehistoric dinosaurs",
+    "kind": "short"
+  },
+  {
+    "topic": "The Giant Siphonophore Size Mystery",
     "kind": "short"
   }
 ]

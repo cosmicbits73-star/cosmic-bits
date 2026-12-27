@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Discovery of Hidden Tubarial Glands",
-    "kind": "short"
-  },
-  {
     "topic": "The Myth of Deep Sea Crushing Pressure",
     "kind": "long"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "The Parker Solar Probe Speed Record",
+    "kind": "short"
+  },
+  {
+    "topic": "The scale of prehistoric dinosaurs",
     "kind": "short"
   }
 ]

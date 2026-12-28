@@ -1,9 +1,5 @@
 [
   {
-    "topic": "What If Vacuum Decay Erased the Universe",
-    "kind": "short"
-  },
-  {
     "topic": "The Dinosaur Death Pose Mystery",
     "kind": "long"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "TRAPPIST-1 Exoplanet Sky Scale",
+    "kind": "short"
+  },
+  {
+    "topic": "Discovery of human tubarial salivary glands",
     "kind": "short"
   }
 ]

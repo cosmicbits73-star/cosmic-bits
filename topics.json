@@ -1,9 +1,5 @@
 [
   {
-    "topic": "The Illusion of Solid Matter",
-    "kind": "long"
-  },
-  {
     "topic": "What If Vacuum Decay Erased the Universe",
     "kind": "short"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "The REM sleep brain activity myth",
+    "kind": "short"
+  },
+  {
+    "topic": "TRAPPIST-1 Exoplanet Sky Scale",
     "kind": "short"
   }
 ]

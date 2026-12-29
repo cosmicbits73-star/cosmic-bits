@@ -1,9 +1,5 @@
 [
   {
-    "topic": "The Big Rip Universe Destruction Scenario",
-    "kind": "long"
-  },
-  {
     "topic": "The Pistol Shrimp Sonoluminescence Weapon",
     "kind": "short"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "Astronaut waste disposal in space",
+    "kind": "short"
+  },
+  {
+    "topic": "Exoplanet atmospheric escape and evaporation",
     "kind": "short"
   }
 ]

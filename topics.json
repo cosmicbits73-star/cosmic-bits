@@ -1,9 +1,5 @@
 [
   {
-    "topic": "The Hubble Tension Crisis in Cosmology",
-    "kind": "short"
-  },
-  {
     "topic": "Alien Life and Exoplanet Density Comparison",
     "kind": "long"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "Galileo Galilei and telescope myths",
+    "kind": "short"
+  },
+  {
+    "topic": "Tardigrade survival using glowing proteins",
     "kind": "short"
   }
 ]

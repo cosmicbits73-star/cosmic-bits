@@ -1,9 +1,5 @@
 [
   {
-    "topic": "The Pistol Shrimp Sonoluminescence Weapon",
-    "kind": "short"
-  },
-  {
     "topic": "The Matter Antimatter Asymmetry Paradox",
     "kind": "long"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "Exoplanet atmospheric escape and evaporation",
+    "kind": "short"
+  },
+  {
+    "topic": "Astronauts and orbital debris collision risks",
     "kind": "short"
   }
 ]

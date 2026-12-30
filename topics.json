@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Deep Ocean Biomass and Mysteries",
-    "kind": "short"
-  },
-  {
     "topic": "The Barn Pole Physics Paradox",
     "kind": "long"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "Earth's core cooling and magnetic field",
+    "kind": "short"
+  },
+  {
+    "topic": "Kangaroo Rat Zero Water Survival",
     "kind": "short"
   }
 ]

@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Cecilia Payne and Stellar Composition Discovery",
-    "kind": "long"
-  },
-  {
     "topic": "Deep Ocean Biomass and Mysteries",
     "kind": "short"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "Vera Rubin and the Dark Matter Mystery",
+    "kind": "short"
+  },
+  {
+    "topic": "Earth's core cooling and magnetic field",
     "kind": "short"
   }
 ]

@@ -1,9 +1,5 @@
 [
   {
-    "topic": "The Shocking Scale of the Dinosaur Asteroid",
-    "kind": "long"
-  },
-  {
     "topic": "Nikola Tesla and Thomas Edison rivalry",
     "kind": "short"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "Light and Special Relativity Time Dilation",
+    "kind": "short"
+  },
+  {
+    "topic": "Human brain high-speed memory replay during sleep",
     "kind": "short"
   }
 ]

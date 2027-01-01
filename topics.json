@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Relativity and the speed of light",
-    "kind": "short"
-  },
-  {
     "topic": "Marie Curie and Radiation Exposure Discovery",
     "kind": "short"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "The Unsolved Deep Sea Golden Orb",
+    "kind": "short"
+  },
+  {
+    "topic": "Saturn Moon Mimas Hidden Ocean Discovery",
     "kind": "short"
   }
 ]

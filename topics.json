@@ -1,9 +1,5 @@
 [
   {
-    "topic": "The Truth Behind Schr\u00f6dinger's Cat Myth",
-    "kind": "long"
-  },
-  {
     "topic": "Total Tyrannosaurus Rex Population on Earth",
     "kind": "short"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "Einstein Nobel Prize Relativity Myth",
+    "kind": "short"
+  },
+  {
+    "topic": "Human DNA Total Length Scale",
     "kind": "short"
   }
 ]

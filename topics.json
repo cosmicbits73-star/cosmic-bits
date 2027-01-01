@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Total Tyrannosaurus Rex Population on Earth",
-    "kind": "short"
-  },
-  {
     "topic": "What if humans never needed to sleep",
     "kind": "short"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "Human DNA Total Length Scale",
+    "kind": "short"
+  },
+  {
+    "topic": "Human scale gravitational time dilation",
     "kind": "short"
   }
 ]

@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Voyager 1 Distance and Communication Delay",
-    "kind": "short"
-  },
-  {
     "topic": "Common swift non-stop flight endurance",
     "kind": "short"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "The Fine Structure Constant 137 Mystery",
+    "kind": "short"
+  },
+  {
+    "topic": "The evolutionary mystery of why we sleep",
     "kind": "short"
   }
 ]

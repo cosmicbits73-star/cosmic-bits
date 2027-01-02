@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Deep ocean creatures and pressure myth",
-    "kind": "short"
-  },
-  {
     "topic": "The Unsolved Longevity of Greenland Sharks",
     "kind": "long"
   },
@@ -1197,6 +1193,10 @@
   },
   {
     "topic": "Immortal jellyfish reverse aging survival",
+    "kind": "short"
+  },
+  {
+    "topic": "Thomas Edison Light Bulb Myth",
     "kind": "short"
   }
 ]
